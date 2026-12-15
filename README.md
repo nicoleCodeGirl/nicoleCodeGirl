@@ -16,7 +16,7 @@ NEW theme: Zodiac Cats — match all 13 zodiac cat medallions!
 
 ### Here are my GitHub Stats
 
-![Nicole's GitHub stats](https://github-readme-stats.vercel.app/api?username=nicoleCodeGirl&theme=ambient_gradient&show_icons=true)
+![Nicole's GitHub stats](https://github-readme-stats.vercel.app/api?username=nicoleCodeGirl&theme=ambient_gradient&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true)
 
 ### Find my work
 
