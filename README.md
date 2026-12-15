@@ -21,7 +21,6 @@ NEW theme: Zodiac Cats — match all 13 zodiac cat medallions!
 ### Find my work
 
 - 🌐 Website: [nicolecodegirl.com](https://nicolecodegirl.com)
-- 🛍️ Etsy: [NicoleCodeGirl on Etsy](https://www.etsy.com/shop/NicoleCodeGirl) — digital downloads, crafts & cat-inspired creations
 - 💼 LinkedIn (my security career): [linkedin.com/in/nicolecodegirl](https://www.linkedin.com/in/nicolecodegirl)
 
 
