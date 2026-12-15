@@ -14,6 +14,16 @@ NEW theme: Zodiac Cats — match all 13 zodiac cat medallions!
 
 [![Memory Game preview](./images/memory-game-promo-preview.gif)](https://raw.githubusercontent.com/nicoleCodeGirl/nicoleCodeGirl/main/images/memory-game-promo.mp4)
 
+### 🚀 What I've Built
+
+My two biggest projects are live products with private codebases — here's what they do and how they're built.
+
+**🎮 [Memory Game](https://memory-game.nicolecodegirl.com)** — a full card-matching game I designed and built, featuring my cats Jack & Jill. Multiple card themes (including Zodiac Cats, 13 zodiac medallions), a live leaderboard, recent games feed, achievement badges, and email signups with confirmation. Built with React, Node/Express, and MySQL.
+
+**🌐 [nicolecodegirl.com](https://www.nicolecodegirl.com)** — my own website and shop, built from scratch. Product catalog with digital downloads, custom order requests, showcase, blog, and gaming pages, with custom social-share previews for every page. Built with React/Vite and Cloudflare Pages + Functions.
+
+📖 More screenshots and details: [my project wiki](https://github.com/nicoleCodeGirl/nicoleCodeGirl/wiki)
+
 ### Here are my GitHub Stats
 
 ![Nicole's GitHub stats](https://github-readme-stats.vercel.app/api?username=nicoleCodeGirl&theme=ambient_gradient&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true)
