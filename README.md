@@ -26,7 +26,7 @@ My two biggest projects are live products with private codebases — here's what
 
 ### Here are my GitHub Stats
 
-![Nicole's GitHub stats](https://github-readme-stats.vercel.app/api?username=nicoleCodeGirl&theme=ambient_gradient&show_icons=true&include_all_commits=true&hide_rank=true)
+![Nicole's GitHub stats](https://github-readme-stats.vercel.app/api?username=nicoleCodeGirl&theme=ambient_gradient&show_icons=true&include_all_commits=true&hide_rank=true&hide=issues,contribs)
 
 ### Find my work
 
